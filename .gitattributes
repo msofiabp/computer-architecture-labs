@@ -1,2 +1,5 @@
 *.c linguist-language=C
 *.h linguist-language=C
+*.cpp linguist-vendored
+*.hpp linguist-vendored
+Makefile linguist-vendored
