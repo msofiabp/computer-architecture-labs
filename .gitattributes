@@ -1,5 +1,10 @@
 *.c linguist-language=C
+**/*.c linguist-language=C
 *.h linguist-language=C
+**/*.h linguist-language=C
 *.cpp linguist-vendored
+**/*.cpp linguist-vendored
 *.hpp linguist-vendored
+**/*.hpp linguist-vendored
 Makefile linguist-vendored
+**/Makefile linguist-vendored
